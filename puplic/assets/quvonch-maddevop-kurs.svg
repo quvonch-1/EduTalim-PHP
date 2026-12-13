@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" role="img" aria-labelledby="title description">
+  <title id="title">Quvonch_MadDevOP</title>
+  <desc id="description">Quvonch_MadDevOP dasturlash kursining noutbuk va kod belgili tasviri</desc>
+  <defs>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8ee8ff"/>
+      <stop offset="1" stop-color="#8c8cff"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#253b73"/>
+      <stop offset="1" stop-color="#121b36"/>
+    </linearGradient>
+  </defs>
+  <circle cx="444" cy="188" r="160" fill="#ffffff" opacity=".07"/>
+  <circle cx="666" cy="105" r="26" fill="#ffc878" opacity=".9"/>
+  <path d="M210 284h465l-34 35H245z" fill="#bed6ff" opacity=".93"/>
+  <rect x="267" y="70" width="355" height="224" rx="22" fill="url(#body)" stroke="#d6e7ff" stroke-width="8"/>
+  <rect x="289" y="91" width="311" height="182" rx="12" fill="#17264a"/>
+  <path d="m358 153-34 30 34 30m145-60 34 30-34 30m-46-70-24 80" fill="none" stroke="url(#screen)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M207 320h471l-27 20H235z" fill="#eef5ff"/>
+  <rect x="414" y="323" width="62" height="8" rx="4" fill="#91a9dc"/>
+  <path d="m191 116 25-25 25 25-25 25zm454 91 20-20 20 20-20 20z" fill="#9bdcf5" opacity=".9"/>
+  <text x="440" y="390" text-anchor="middle" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" letter-spacing="1">Quvonch_MadDevOP</text>
+</svg>

@@ -1,0 +1,7 @@
+﻿/app/storage/videos/*
+/app/storage/submissions/*
+!/app/storage/**/.gitkeep
+/app/config/click.local.php
+/app/config/*.local.php
+/.vscode/
+/.idea/

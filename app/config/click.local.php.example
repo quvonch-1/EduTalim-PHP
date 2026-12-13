@@ -1,0 +1,9 @@
+<?php
+// Nusxasini click.local.php nomi bilan saqlang. Haqiqiy merchant ma’lumotlari chiqqachgina to‘ldiring.
+// Bu fayl puplic papkasidan tashqarida turadi; maxfiy kalitni hech kimga yubormang.
+return [
+    'service_id' => 'CLICK_SERVICE_ID_SHU_YERGA',
+    'merchant_id' => 'CLICK_MERCHANT_ID_SHU_YERGA',
+    'secret_key' => 'CLICK_MAXFIY_KALIT_SHU_YERGA',
+    'public_base_url' => 'https://saytingiz.uz',
+];
